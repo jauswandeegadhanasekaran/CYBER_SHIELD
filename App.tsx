@@ -1,7 +1,7 @@
 
 import React, { useState, useEffect, useMemo, Suspense, lazy } from 'react';
 import { Mission, User, ThemeType, Difficulty, SystemConfig } from './types';
-import Dashboard from './pages/Dashboard';
+import Dashboard from './Dashboard';
 import { 
   getCurrentUser, logout as doLogout, getUsers, saveUser, 
   loginAttempt, logActivity, hashPassword, getSystemConfig, addLog 
