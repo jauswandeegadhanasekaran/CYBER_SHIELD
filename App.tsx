@@ -12,12 +12,12 @@ import { scoreboardService } from './services/scoreboardService';
 import { Shield, Loader2, Volume2, VolumeX, Trophy, ShieldAlert, ArrowLeft, Key, User as UserIcon } from 'lucide-react';
 
 // Lazy load modules
-const HackerVsDefender = lazy(() => import('./pages/HackerVsDefender'));
-const DeepfakeDefender = lazy(() => import('./pages/DeepfakeDefender'));
-const PhishingMission = lazy(() => import('./pages/PhishingMission'));
-const CyberQuiz = lazy(() => import('./pages/CyberQuiz'));
-const AdminPanel = lazy(() => import('./pages/AdminPanel'));
-const Leaderboard = lazy(() => import('./pages/Leaderboard'));
+const HackerVsDefender = lazy(() => import('./HackerVsDefender'));
+const DeepfakeDefender = lazy(() => import('./DeepfakeDefender'));
+const PhishingMission = lazy(() => import('./PhishingMission'));
+const CyberQuiz = lazy(() => import('./CyberQuiz'));
+const AdminPanel = lazy(() => import('./AdminPanel'));
+const Leaderboard = lazy(() => import('./Leaderboard'));
 
 const ALL_MISSIONS: Mission[] = [
   { id: 'game-1', title: 'Hacker vs Defender', description: 'Stop digital monsters! Use bubbly shields to bounce attacks.', category: 'matching', difficulty: 'Medium', points: 1500, status: 'available', icon: 'swords' },
